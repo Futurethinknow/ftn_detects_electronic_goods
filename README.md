@@ -1,0 +1,1 @@
+# ftn_detects_electronic_goods
